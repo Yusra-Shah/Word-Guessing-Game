@@ -108,27 +108,27 @@ Or simply double-click the provided word_guessing_game.exe on Windows.
 
 **Main Menu**
 
-![Main Menu](screenshots/main_menu.png)
+![Main Menu](Screenshot%20(711).png)
 
 **Category Selection**
 
-![Category Selection](screenshots/category_selection.png)
+![Category Selection](Screenshot%20(712).png)
 
 **Single Player Gameplay**
 
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](Screenshot%20(713).png)
 
 **Game Over Screen**
 
-![Game Over](screenshots/game_over.png)
+![Game Over](Screenshot%20(714).png)
 
 **Multiplayer Mode**
 
-![Multiplayer](screenshots/multiplayer.png)
+[Multiplayer Setup](Screenshot%20(716).png)
 
 **Leaderboard**
 
-![Leaderboard](screenshots/leaderboard.png)
+![Leaderboard](Screenshot%20(718).png)
 
 ---
 
